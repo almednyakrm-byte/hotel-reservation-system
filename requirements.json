@@ -1,0 +1,47 @@
+{
+  "project_name": "Hotel Reservation System",
+  "project_type": "booking_system",
+  "modules": [
+    "Rooms",
+    "Reservations",
+    "Customers"
+  ],
+  "pages": [
+    "index",
+    "login",
+    "register",
+    "list_rooms",
+    "make_reservation",
+    "view_reservations",
+    "customer_profile"
+  ],
+  "permissions": {
+    "guest": [
+      "index",
+      "login",
+      "register",
+      "list_rooms"
+    ],
+    "user": [
+      "index",
+      "login",
+      "register",
+      "list_rooms",
+      "make_reservation",
+      "view_reservations",
+      "customer_profile"
+    ],
+    "admin": [
+      "index",
+      "login",
+      "register",
+      "list_rooms",
+      "make_reservation",
+      "view_reservations",
+      "customer_profile",
+      "manage_rooms",
+      "manage_reservations",
+      "manage_customers"
+    ]
+  }
+}
